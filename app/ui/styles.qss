@@ -1,0 +1,136 @@
+/* =========================
+   GLOBAL
+========================= */
+
+QMainWindow {
+    background-color: #0b0f19;
+}
+
+QWidget {
+    color: #e5e7eb;
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+#sidebar {
+    background-color: #111827;
+    border-right: 1px solid #1f2937;
+}
+
+#app_title {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+/* =========================
+   PAGE TITLE
+========================= */
+
+#page_title {
+    font-size: 24pt;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+
+/* =========================
+   PARTICIPANT CARDS
+========================= */
+
+#participant_card {
+    background-color: #111827;
+    border: 1px solid #273244;
+    border-radius: 12px;
+}
+
+#participant_name {
+    font-size: 15pt;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+#participant_status {
+    color: #9ca3af;
+    font-size: 9pt;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+QPushButton {
+    background-color: #1f2937;
+    color: #e5e7eb;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+QPushButton:hover {
+    background-color: #374151;
+}
+
+QPushButton:pressed {
+    background-color: #4b5563;
+}
+
+
+/* PRIMARY BUTTON */
+
+QPushButton#start_button {
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+
+QPushButton#start_button:hover {
+    background-color: #818cf8;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+QLineEdit {
+    background-color: #111827;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #6366f1;
+}
+
+
+/* =========================
+   CONVERSATION
+========================= */
+
+QTextEdit {
+    background-color: #111827;
+    color: #e5e7eb;
+    border: 1px solid #273244;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+QLabel {
+    background-color: transparent;
+}
