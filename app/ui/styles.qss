@@ -134,3 +134,20 @@ QTextEdit {
 QLabel {
     background-color: transparent;
 }
+
+
+#conference_status {
+    color: #818cf8;
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+#participant_status {
+    color: #9ca3af;
+    font-size: 9pt;
+}
+
+QPushButton:disabled {
+    background-color: #111827;
+    color: #6b7280;
+}
